@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>LOGIN ADMIN</h2>
+
+<input id="u" placeholder="admin"><br><br>
+<input id="p" type="password" placeholder="admin123"><br><br>
+
+<button onclick="login()">LOGIN</button>
+
+<script>
+function login(){
+ if(u.value=="admin" && p.value=="admin123"){
+   location.href="dashboard.html";
+ } else {
+   alert("salah");
+ }
+}
+</script>
+
+</body>
+</html>
